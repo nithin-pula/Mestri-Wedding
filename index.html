@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5C0A1B">
+  <meta name="description" content="With the blessings of our families, join us for the wedding celebrations of Pasupuleti Pravallika and Dandu Devender Reddy in Madanapalli.">
+  <title>Pasupuleti &amp; Dandu | Wedding Invitation</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%235C0A1B'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Cpath d='M32 13c-7 8-8 14 0 19 8-5 7-11 0-19Zm-2 17c-9-5-15-2-16 7 8 4 14 1 16-7Zm4 0c9-5 15-2 16 7-8 4-14 1-16-7ZM17 41c3 10 8 13 15 9 7 4 12 1 15-9-8 2-12 5-15 9-3-4-7-7-15-9Z' fill='%23F7E7A8' stroke='%23D4AF37' stroke-width='1.3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --maroon: #5C0A1B;
+      --crimson: #800020;
+      --ivory: #FFFDF7;
+      --gold: #D4AF37;
+      --gold-light: #F7E7A8;
+      --ink: #35151b;
+      --muted: #795b50;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      overflow-x: hidden;
+    }
+    body.telugu { font-family: "Noto Serif Telugu", serif; }
+    .display { font-family: "Cinzel Decorative", serif; }
+    .serif { font-family: "Playfair Display", serif; }
+    .telugu-font { font-family: "Noto Serif Telugu", serif; }
+    .gold-text {
+      background: linear-gradient(110deg, #9d7220 4%, #f8e8a4 28%, #c49a32 48%, #fff1b7 66%, #a8791d 94%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .gold-rule { height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+    .top-garland {
+      position: absolute; z-index: 4; left: 0; top: 0; width: 100%; height: 83px;
+      pointer-events: none; opacity: .9;
+    }
+    .leaf-row { display: flex; justify-content: center; gap: 5px; }
+    .leaf-row span {
+      display: block; width: 16px; height: 29px; margin-top: -3px;
+      border-radius: 100% 0 100% 0; transform: rotate(38deg);
+      background: linear-gradient(135deg, #6b913b, #b3a750 68%, #e1b54a);
+      border: 1px solid rgba(255,255,255,.32);
+    }
+    .leaf-row span:nth-child(even) { transform: rotate(128deg) translateY(3px); }
+    .garland-line { height: 2px; margin: 0 10px; background: linear-gradient(90deg, transparent, #9b7330, #ead88b, #9b7330, transparent); }
+    .petal-drop {
+      position: absolute; top: 22px; left: 50%; width: 18px; height: 25px;
+      border-radius: 50% 50% 48% 48%; border: 1px solid rgba(212,175,55,.52);
+      background: radial-gradient(ellipse at 50% 36%, #f5bb48 0 24%, #cb782a 26% 50%, #962c3c 75%);
+      transform: translateX(-50%);
+    }
+    .arch {
+      border: 1px solid rgba(212,175,55,.65);
+      border-radius: 48% 48% 8px 8px / 18% 18% 8px 8px;
+      box-shadow: inset 0 0 0 5px rgba(212,175,55,.08), inset 0 0 0 7px rgba(212,175,55,.2);
+      position: relative;
+    }
+    .mandala {
+      position: absolute; width: min(660px, 94vw); height: min(660px, 94vw);
+      inset: 50% auto auto 50%; transform: translate(-50%, -50%);
+      opacity: .12; animation: turn 150s linear infinite; pointer-events: none;
+    }
+    @keyframes turn { to { rotate: 360deg; } }
+    .section-kicker { color: #966d23; letter-spacing: .24em; text-transform: uppercase; font-size: .68rem; font-weight: 800; }
+    .ornament-card {
+      background: linear-gradient(145deg, rgba(255,255,255,.93), rgba(255,250,231,.94));
+      border: 1px solid rgba(180,137,42,.58);
+      box-shadow: 0 16px 48px rgba(92,10,27,.09), inset 0 0 0 5px rgba(212,175,55,.07);
+    }
+    .family-card { overflow: hidden; position: relative; }
+    .family-card:before, .family-card:after {
+      content: "✦"; position: absolute; color: rgba(180,137,42,.42); font-size: 1rem;
+    }
+    .family-card:before { top: 14px; left: 16px; }
+    .family-card:after { bottom: 14px; right: 16px; }
+    .event-card { position: relative; overflow: hidden; }
+    .event-card:after {
+      content: ""; position: absolute; height: 150px; width: 150px; right: -48px; top: -50px;
+      border: 1px solid rgba(212,175,55,.18); border-radius: 50%;
+      box-shadow: 0 0 0 12px rgba(212,175,55,.045), 0 0 0 24px rgba(212,175,55,.035);
+      pointer-events: none;
+    }
+    .lotus-divider { display: flex; align-items: center; justify-content: center; gap: 15px; color: #b28a31; }
+    .lotus-divider:before, .lotus-divider:after { content: ""; width: min(100px, 20vw); height: 1px; background: linear-gradient(90deg, transparent, #c59c40); }
+    .lotus-divider:after { transform: rotate(180deg); }
+    .open-curtain {
+      position: fixed; z-index: 60; inset: 0; display: grid; grid-template-columns: 1fr 1fr;
+      background: #3e0613; transition: visibility 1.65s;
+    }
+    .open-curtain.is-open { visibility: hidden; pointer-events: none; }
+    .curtain-panel {
+      position: relative; z-index: 1; background:
+        radial-gradient(ellipse at 50% 20%, rgba(183,54,70,.34), transparent 44%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 2px, transparent 2px 12px),
+        linear-gradient(100deg, #3f0614, #700b23 48%, #4a0718);
+      box-shadow: inset -18px 0 36px rgba(20,0,4,.28);
+      transition: transform 1.55s cubic-bezier(.76,0,.24,1);
+    }
+    .curtain-panel.right { transform: scaleX(-1); }
+    .is-open .curtain-panel.left { transform: translateX(-102%); }
+    .is-open .curtain-panel.right { transform: translateX(102%) scaleX(-1); }
+    .curtain-panel:after { content: ""; position: absolute; top: 0; right: 12px; height: 100%; width: 2px; background: linear-gradient(transparent, rgba(231,194,88,.75), transparent); }
+    .intro-content { position: absolute; z-index: 2; inset: 0; display: grid; place-items: center; text-align: center; color: white; transition: opacity .55s; }
+    .is-open .intro-content { opacity: 0; pointer-events: none; }
+    .seal {
+      width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center;
+      border: 1px solid var(--gold); background: linear-gradient(145deg, #f8e7a4, #b68b2b 40%, #f5e29b 70%, #977020);
+      color: #57101b; box-shadow: 0 0 0 8px rgba(212,175,55,.12), 0 0 52px rgba(237,199,88,.28);
+    }
+    .open-button { min-height: 48px; border: 1px solid #e8ca68; transition: transform .2s, box-shadow .2s; }
+    .open-button:hover { transform: translateY(-2px); box-shadow: 0 7px 25px rgba(212,175,55,.22); }
+    .lang-switch { backdrop-filter: blur(14px); background: rgba(255,253,247,.93); }
+    .music-button { min-width: 48px; min-height: 48px; }
+    .sparkle { position: fixed; z-index: 3; pointer-events: none; color: #bd9338; opacity: .68; animation: drift 9s linear forwards; }
+    @keyframes drift { from { transform: translateY(0) rotate(0); opacity: 0; } 12% { opacity: .68; } to { transform: translateY(-100vh) rotate(260deg); opacity: 0; } }
+    .petal-burst { position: fixed; z-index: 80; pointer-events: none; font-size: 19px; animation: burst 1.2s ease-out forwards; }
+    @keyframes burst { 0% { opacity: 1; transform: translate(0,0) scale(.5) rotate(0); } 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(1.35) rotate(180deg); } }
+    .wish-toast { opacity: 0; transform: translateY(12px); transition: .3s ease; pointer-events: none; }
+    .wish-toast.show { opacity: 1; transform: translateY(0); }
+    .telugu-copy { display: none; }
+    body.telugu .english-copy { display: none !important; }
+    body.telugu .telugu-copy { display: initial; }
+    .family-card .telugu-copy, .event-card .telugu-copy { display: none; }
+    body.telugu .family-card .telugu-copy, body.telugu .event-card .telugu-copy { display: block; }
+    body.telugu .family-card .english-copy, body.telugu .event-card .english-copy { display: none !important; }
+    .map-frame { filter: saturate(.78) sepia(.12); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <audio id="bgMusic" loop preload="none">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="open-curtain" id="intro" aria-label="Wedding invitation opening">
+    <div class="curtain-panel left"></div>
+    <div class="curtain-panel right"></div>
+    <div class="intro-content px-5">
+      <div class="flex flex-col items-center max-w-lg">
+        <svg class="mb-5 h-16 w-16 text-[#e2c46a]" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <path d="M50 9c-9 10-13 18-13 26 0 7 5 12 13 12s13-5 13-12C63 27 59 19 50 9Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M39 24c-9-8-17-9-23-8 4 9 11 15 23 16M61 24c9-8 17-9 23-8-4 9-11 15-23 16M44 21c-3-10-1-16 3-21 6 7 8 14 5 22M56 21c3-10 1-16-3-21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M40 43h20l-2 9c12 7 17 17 13 30-2 7-11 11-21 11S31 89 29 82c-4-13 1-23 13-30l-2-9Z" fill="currentColor" fill-opacity=".2" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M37 53h26M33 82h34M41 43l9-4 9 4M43 69c4-5 10-5 14 0-4 6-10 6-14 0Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="50" cy="69" r="2" fill="currentColor"/>
+        </svg>
+        <p class="telugu-font text-sm text-[#f3dda1]">శ్రీ వేంకటేశ్వర స్వామి వారి ఆశీస్సులతో</p>
+        <p class="section-kicker mt-4 text-[#e5ca78]">A sacred beginning</p>
+        <h1 class="display mt-3 text-3xl font-bold text-[#fff7dd] sm:text-4xl">Subhamasthu</h1>
+        <p class="serif mt-3 text-base italic text-[#f1e4c4]">A celebration of love, family &amp; tradition</p>
+        <button id="openInvite" class="open-button mt-8 rounded-full bg-[#d4af37] px-8 py-3 text-sm font-extrabold tracking-[.15em] text-[#4c0a18] shadow-lg" type="button">
+          <span class="english-copy">OPEN INVITATION</span><span class="telugu-copy telugu-font">ఆహ్వాన పత్రికను తెరవండి</span>
+        </button>
+        <p class="mt-4 text-xs text-[#e7d9bb]">Tap to open &amp; hear the celebration</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="top-garland" aria-hidden="true">
+    <div class="garland-line"></div>
+    <div class="leaf-row" id="leafRow"></div>
+    <span class="petal-drop"></span>
+  </div>
+
+  <header class="fixed left-0 right-0 top-3 z-30 flex justify-center px-3">
+    <nav class="lang-switch flex items-center gap-1 rounded-full border border-[#d4af37]/50 p-1 shadow-md" aria-label="Language selector">
+      <button class="lang-btn min-h-10 rounded-full px-4 text-xs font-bold tracking-wide text-[#6a3940]" data-lang="en" aria-pressed="true" type="button">EN</button>
+      <button class="lang-btn telugu-font min-h-10 rounded-full px-4 text-xs font-bold text-[#6a3940]" data-lang="te" aria-pressed="false" type="button">తెలుగు</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative flex min-h-[740px] items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_50%_42%,#fffdf7_0%,#fff8e7_63%,#f3e5c4_100%)] px-4 pb-20 pt-32 sm:min-h-[790px]">
+      <svg class="mandala" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <g stroke="#946e29" stroke-width="1.1">
+          <circle cx="200" cy="200" r="35"/><circle cx="200" cy="200" r="63"/><circle cx="200" cy="200" r="91"/><circle cx="200" cy="200" r="121"/><circle cx="200" cy="200" r="154"/><circle cx="200" cy="200" r="184"/>
+          <g id="mandalaPetals"></g>
+        </g>
+      </svg>
+      <div class="relative z-[2] mx-auto w-full max-w-5xl text-center">
+        <div class="arch mx-auto max-w-4xl px-5 pb-9 pt-12 sm:px-12 sm:pb-12 sm:pt-16">
+          <p class="serif text-sm font-semibold italic text-[#6f1128]">SriRasthu! | Subhamasthu!! | Kalyanamasthu!</p>
+          <p class="telugu-font mt-1 text-sm font-semibold text-[#6f1128] sm:text-base">శ్రీరస్తు! | శుభమస్తు!! | కళ్యాణమస్తు!!</p>
+          <p class="serif mt-3 text-sm italic text-[#6b4c37] sm:text-base">Sri Lakshmi Venkateswara Swamy Prasannam</p>
+          <p class="telugu-font mt-1 text-xs text-[#765f50] sm:text-sm">॥ జగతః పితరౌ వందే పార్వతీ పరమేశ్వరౌ ॥</p>
+          <div class="lotus-divider my-7 text-xl" aria-hidden="true"><span>❀</span></div>
+          <p class="section-kicker mb-3">Together with their families</p>
+          <h1 class="display gold-text text-3xl font-black leading-tight sm:text-5xl md:text-6xl">Pravallika <span class="block py-1 text-2xl sm:text-3xl">&amp;</span> Devender Reddy</h1>
+          <p class="serif mt-4 text-lg italic text-[#6c3e36] sm:text-xl">
+            <span class="english-copy">invite you to share in their joy</span>
+            <span class="telugu-copy telugu-font">వివాహ శుభవేళ మీకు సాదర ఆహ్వానం</span>
+          </p>
+          <div class="mx-auto mt-7 flex max-w-xl items-center justify-center gap-4 text-[#712033]">
+            <span class="h-px flex-1 bg-gradient-to-r from-transparent to-[#c3a04d]"></span>
+            <span class="display text-xs tracking-[.22em] sm:text-sm">16 DECEMBER 2026</span>
+            <span class="h-px flex-1 bg-gradient-to-l from-transparent to-[#c3a04d]"></span>
+          </div>
+          <div class="mt-8">
+            <p class="section-kicker mb-4"><span class="english-copy">Counting down to the Muhurtham</span><span class="telugu-copy telugu-font">శుభ ముహూర్తానికి సమయం</span></p>
+            <div id="countdown" class="mx-auto grid max-w-md grid-cols-4 gap-2 sm:gap-4" aria-live="off">
+              <div class="rounded-xl border border-[#d4af37]/45 bg-white/70 px-2 py-3 shadow-sm"><span id="days" class="display block text-xl font-bold text-[#6b1024] sm:text-3xl">--</span><span class="mt-1 block text-[9px] uppercase tracking-[.12em] text-[#846b54] sm:text-[10px]"><span class="english-copy">Days</span><span class="telugu-copy telugu-font">రోజులు</span></span></div>
+              <div class="rounded-xl border border-[#d4af37]/45 bg-white/70 px-2 py-3 shadow-sm"><span id="hours" class="display block text-xl font-bold text-[#6b1024] sm:text-3xl">--</span><span class="mt-1 block text-[9px] uppercase tracking-[.12em] text-[#846b54] sm:text-[10px]"><span class="english-copy">Hours</span><span class="telugu-copy telugu-font">గంటలు</span></span></div>
+              <div class="rounded-xl border border-[#d4af37]/45 bg-white/70 px-2 py-3 shadow-sm"><span id="minutes" class="display block text-xl font-bold text-[#6b1024] sm:text-3xl">--</span><span class="mt-1 block text-[9px] uppercase tracking-[.12em] text-[#846b54] sm:text-[10px]"><span class="english-copy">Minutes</span><span class="telugu-copy telugu-font">నిమిషాలు</span></span></div>
+              <div class="rounded-xl border border-[#d4af37]/45 bg-white/70 px-2 py-3 shadow-sm"><span id="seconds" class="display block text-xl font-bold text-[#6b1024] sm:text-3xl">--</span><span class="mt-1 block text-[9px] uppercase tracking-[.12em] text-[#846b54] sm:text-[10px]"><span class="english-copy">Seconds</span><span class="telugu-copy telugu-font">క్షణాలు</span></span></div>
+            </div>
+          </div>
+        </div>
+        <a href="#families" class="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-xs font-bold text-[#6b1024] hover:bg-white/50">
+          <span class="english-copy">Discover the celebration</span><span class="telugu-copy telugu-font">వివరాలు చూడండి</span><span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="families" class="relative overflow-hidden px-4 py-20 sm:py-24">
+      <div class="absolute inset-0 bg-[linear-gradient(180deg,#fffdf7,#fbf3e3)]"></div>
+      <div class="relative mx-auto max-w-6xl">
+        <div class="mb-10 text-center">
+          <p class="section-kicker"><span class="english-copy">Two families, one beautiful beginning</span><span class="telugu-copy telugu-font">రెండు కుటుంబాల ఆనంద వేడుక</span></p>
+          <h2 class="serif mt-3 text-3xl font-semibold text-[#5c0a1b] sm:text-4xl"><span class="english-copy">The Families</span><span class="telugu-copy telugu-font">వధూవరుల పరిచయం</span></h2>
+          <div class="lotus-divider mt-4 text-xl" aria-hidden="true">❀</div>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-2 lg:gap-8">
+          <article class="ornament-card family-card rounded-[2rem] px-6 py-8 text-center sm:px-10 sm:py-10">
+            <div class="mx-auto mb-4 grid h-14 w-14 place-items-center rounded-full border border-[#d4af37] bg-[#fff9e9] text-2xl text-[#9b7428]" aria-hidden="true">❀</div>
+            <p class="section-kicker"><span class="english-copy">The Bride</span><span class="telugu-copy telugu-font">వధువు</span></p>
+            <h3 class="display mt-2 text-xl font-bold leading-relaxed text-[#800020] sm:text-2xl">Chi.La.Sou. Pasupuleti Pravallika</h3>
+            <p class="serif mt-2 text-sm italic text-[#765b4a]">B.Tech (Tata Consultancy Services)</p>
+            <div class="gold-rule my-6"></div>
+            <div class="english-copy">
+              <p class="serif text-base leading-7 text-[#53383a]">Only daughter of <strong class="text-[#67132a]">Smt. P. Sivakumari &amp; Sri P. R. Nagaraja</strong></p>
+              <p class="mt-2 text-sm leading-6 text-[#795f53]">Thippareddygaripalli, Cheekalabailu (V), Madanapalli (M), Annamayya Dist.</p>
+              <p class="serif mt-5 text-sm italic leading-6 text-[#765b4a]">Granddaughter of Late Smt. Pasupuleti Shanthamma &amp; Late Sri P. R. Venkatramana</p>
+            </div>
+            <div class="telugu-copy telugu-font text-sm leading-8 text-[#53383a]">
+              <p>శ్రీమతి పి. శివకుమారి &amp; శ్రీ పి. ఆర్. నాగరాజు దంపతుల ఏకైక కుమార్తె</p>
+              <p class="mt-2 text-xs leading-7 text-[#795f53]">తిప్పారెడ్డిగారిపల్లి, చీకలబైలు (గ్రా), మదనపల్లి (మం), అన్నమయ్య జిల్లా</p>
+              <p class="mt-4 text-xs leading-7">స్వర్గీయ శ్రీమతి పసుపులేటి శాంతమ్మ &amp; స్వర్గీయ శ్రీ పి. ఆర్. వెంకటరమణ గార్ల మనవరాలు</p>
+              <p class="mt-3 text-xs">బి.టెక్ · టాటా కన్సల్టెన్సీ సర్వీసెస్</p>
+            </div>
+          </article>
+          <article class="ornament-card family-card rounded-[2rem] px-6 py-8 text-center sm:px-10 sm:py-10">
+            <div class="mx-auto mb-4 grid h-14 w-14 place-items-center rounded-full border border-[#d4af37] bg-[#fff9e9] text-2xl text-[#9b7428]" aria-hidden="true">❀</div>
+            <p class="section-kicker"><span class="english-copy">The Groom</span><span class="telugu-copy telugu-font">వరుడు</span></p>
+            <h3 class="display mt-2 text-xl font-bold leading-relaxed text-[#800020] sm:text-2xl">Chi. Dandu Devender Reddy</h3>
+            <p class="serif mt-2 text-sm italic text-[#765b4a]">B.Tech (Tredence Inc, Bangalore)</p>
+            <div class="gold-rule my-6"></div>
+            <div class="english-copy">
+              <p class="serif text-base leading-7 text-[#53383a]">Eldest son of <strong class="text-[#67132a]">Smt. D. Sujatha &amp; Sri D. Valireddy</strong></p>
+              <p class="mt-2 text-sm leading-6 text-[#795f53]">Pillagundlapalli, Elavanellore (P), Ramasamudram (M), Annamayya Dist.</p>
+            </div>
+            <div class="telugu-copy telugu-font text-sm leading-8 text-[#53383a]">
+              <p>శ్రీమతి డి. సుజాత &amp; శ్రీ డి. వలిరెడ్డి దంపతుల పెద్ద కుమారుడు</p>
+              <p class="mt-3 text-xs leading-7 text-[#795f53]">పిల్లగుండ్లపల్లి, ఎలవనెల్లూరు (పంచాయతీ), రామసముద్రం (మం), అన్నమయ్య జిల్లా</p>
+              <p class="mt-4 text-xs">బి.టెక్ · ట్రెడెన్స్ ఇంక్., బెంగళూరు</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="relative bg-[#5c0a1b] px-4 py-20 text-white sm:py-24">
+      <div class="absolute inset-0 opacity-[.08]" aria-hidden="true" style="background-image:radial-gradient(#e9cf79 1px,transparent 1px);background-size:23px 23px"></div>
+      <div class="relative mx-auto max-w-6xl">
+        <div class="mb-10 text-center">
+          <p class="section-kicker !text-[#e7ca74]"><span class="english-copy">Mark your calendar</span><span class="telugu-copy telugu-font">శుభకార్యాల వివరాలు</span></p>
+          <h2 class="serif mt-3 text-3xl font-semibold text-[#fff7dd] sm:text-4xl"><span class="english-copy">Wedding Itinerary</span><span class="telugu-copy telugu-font">వివాహ వేడుకలు</span></h2>
+          <div class="lotus-divider mt-4 text-xl text-[#e0c168]" aria-hidden="true">❀</div>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <article class="ornament-card event-card rounded-[1.75rem] px-6 py-8 text-center text-[#35151b] sm:px-9 sm:py-10">
+            <p class="section-kicker"><span class="english-copy">Join us for</span><span class="telugu-copy telugu-font">మీకు సాదర ఆహ్వానం</span></p>
+            <h3 class="serif mt-3 text-2xl font-bold text-[#6b1024] sm:text-3xl"><span class="english-copy">Reception &amp; Dinner</span><span class="telugu-copy telugu-font">రిసెప్షన్ &amp; విందు</span></h3>
+            <p class="mt-5 text-sm font-semibold text-[#70534a]"><span class="english-copy">Tuesday</span><span class="telugu-copy telugu-font">మంగళవారం</span> · 15-12-2026</p>
+            <p class="display mt-2 text-lg font-bold text-[#9a6f1e]">7:00 PM <span class="serif text-sm font-normal italic">onwards</span></p>
+            <p class="mt-4 text-sm leading-6 text-[#795f53]">B.D.S Function Hall<br>Molakaladinne, Punganur Road, Madanapalli</p>
+            <a class="calendar-link mt-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#9d7829] px-5 py-2 text-xs font-bold text-[#6b1024] transition hover:bg-[#6b1024] hover:text-white" target="_blank" rel="noopener noreferrer"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reception%20%26%20Dinner%20-%20Pravallika%20%26%20Devender&amp;dates=20261215T190000/20261215T230000&amp;ctz=Asia%2FKolkata&amp;details=Reception%20and%20dinner%20celebrating%20the%20wedding%20of%20Pasupuleti%20Pravallika%20and%20Dandu%20Devender%20Reddy.&amp;location=B.D.S%20Function%20Hall%2C%20Molakaladinne%2C%20Punganur%20Road%2C%20Madanapalli">
+              <span aria-hidden="true">＋</span><span class="english-copy">Add to Google Calendar</span><span class="telugu-copy telugu-font">గూగుల్ క్యాలెండర్‌లో చేర్చండి</span>
+            </a>
+          </article>
+          <article class="ornament-card event-card rounded-[1.75rem] px-6 py-8 text-center text-[#35151b] sm:px-9 sm:py-10">
+            <p class="section-kicker"><span class="english-copy">The auspicious moment</span><span class="telugu-copy telugu-font">శుభ ముహూర్తం</span></p>
+            <h3 class="serif mt-3 text-2xl font-bold text-[#6b1024] sm:text-3xl"><span class="english-copy">Sumuhurtham (Wedding)</span><span class="telugu-copy telugu-font">సుముహూర్తం (వివాహం)</span></h3>
+            <p class="mt-5 text-sm font-semibold text-[#70534a]"><span class="english-copy">Wednesday</span><span class="telugu-copy telugu-font">బుధవారం</span> · 16-12-2026</p>
+            <p class="display mt-2 text-lg font-bold text-[#9a6f1e]">3:10 AM – 4:10 AM</p>
+            <p class="serif mt-2 text-sm italic text-[#795f53]"><span class="english-copy">Subha Thula Lagnam</span><span class="telugu-copy telugu-font">శుభ తులా లగ్నం</span></p>
+            <p class="mt-4 text-sm leading-6 text-[#795f53]">B.D.S Function Hall<br>Molakaladinne, Punganur Road, Madanapalli</p>
+            <a class="calendar-link mt-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#9d7829] px-5 py-2 text-xs font-bold text-[#6b1024] transition hover:bg-[#6b1024] hover:text-white" target="_blank" rel="noopener noreferrer"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sumuhurtham%20%28Wedding%29%20-%20Pravallika%20%26%20Devender&amp;dates=20261216T031000/20261216T041000&amp;ctz=Asia%2FKolkata&amp;details=Wedding%20of%20Pasupuleti%20Pravallika%20and%20Dandu%20Devender%20Reddy.%20Subha%20Thula%20Lagnam.&amp;location=B.D.S%20Function%20Hall%2C%20Molakaladinne%2C%20Punganur%20Road%2C%20Madanapalli">
+              <span aria-hidden="true">＋</span><span class="english-copy">Add to Google Calendar</span><span class="telugu-copy telugu-font">గూగుల్ క్యాలెండర్‌లో చేర్చండి</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="venue" class="px-4 py-20 sm:py-24">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-9 text-center">
+          <p class="section-kicker"><span class="english-copy">We’ll be waiting for you</span><span class="telugu-copy telugu-font">మీ రాకకై ఎదురుచూస్తున్నాము</span></p>
+          <h2 class="serif mt-3 text-3xl font-semibold text-[#5c0a1b] sm:text-4xl"><span class="english-copy">Celebration Venue</span><span class="telugu-copy telugu-font">వేదిక</span></h2>
+        </div>
+        <div class="ornament-card overflow-hidden rounded-[2rem] lg:grid lg:grid-cols-[.8fr_1.2fr]">
+          <div class="flex flex-col justify-center p-7 sm:p-10">
+            <div class="mb-5 text-3xl text-[#9c762b]" aria-hidden="true">⌖</div>
+            <p class="section-kicker"><span class="english-copy">The wedding celebrations</span><span class="telugu-copy telugu-font">వివాహ వేదిక</span></p>
+            <h3 class="serif mt-3 text-2xl font-bold text-[#6b1024] sm:text-3xl">B.D.S Function Hall</h3>
+            <p class="mt-3 text-sm leading-7 text-[#795f53]">Molakaladinne,<br>Punganur Road, Madanapalli.</p>
+            <a class="mt-6 inline-flex min-h-12 w-fit items-center justify-center gap-2 rounded-full bg-[#5c0a1b] px-6 py-3 text-sm font-bold text-[#fff8e4] transition hover:bg-[#800020]" href="https://www.google.com/maps/dir/?api=1&amp;destination=BDS+Function+Hall%2C+Madanapalli" target="_blank" rel="noopener noreferrer">
+              <span class="english-copy">Get Directions</span><span class="telugu-copy telugu-font">దారి వివరాలు పొందండి</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="min-h-[300px] bg-[#eee5d2] sm:min-h-[380px]">
+            <iframe class="map-frame h-full min-h-[300px] w-full border-0 sm:min-h-[380px]" title="Map showing B.D.S Function Hall, Madanapalli" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=BDS%20Function%20Hall%20Madanapalli&amp;output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[linear-gradient(180deg,#fbf3e3,#fffdf7)] px-4 py-16 sm:py-20">
+      <div class="mx-auto max-w-3xl text-center">
+        <div class="lotus-divider text-2xl" aria-hidden="true">❀</div>
+        <p class="telugu-font mt-7 text-base leading-8 text-[#6b1024]">శ్రీరస్తు! శుభమస్తు!! కళ్యాణమస్తు!!</p>
+        <h2 class="serif mt-3 text-2xl font-semibold text-[#5c0a1b] sm:text-3xl"><span class="english-copy">Your presence is our greatest blessing</span><span class="telugu-copy telugu-font">మీ ఆశీస్సులే మాకు అమూల్యమైన కానుక</span></h2>
+        <p class="mt-3 text-sm text-[#795f53]"><span class="english-copy">Send the couple your love and Akshintalu.</span><span class="telugu-copy telugu-font">వధూవరులకు మీ ప్రేమాభిమానాలు, అక్షింతలు పంపండి.</span></p>
+        <button id="blessButton" type="button" class="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#b18a36] bg-white px-6 py-3 text-sm font-bold text-[#641126] shadow-sm transition hover:-translate-y-0.5 hover:bg-[#fff8e7] hover:shadow-md">
+          <span aria-hidden="true">✿</span><span class="english-copy">Send Akshintalu / Blessings</span><span class="telugu-copy telugu-font">అక్షింతలు / ఆశీస్సులు పంపండి</span>
+        </button>
+        <p id="wishToast" class="wish-toast mt-4 text-sm font-semibold text-[#8c6928]" role="status" aria-live="polite">
+          <span class="english-copy">Your blessings have reached the happy couple!</span><span class="telugu-copy telugu-font">మీ ఆశీస్సులు వధూవరులకు చేరాయి!</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative overflow-hidden bg-[#420714] px-4 py-10 text-center text-[#f7e9c4]">
+    <div class="relative z-[1] mx-auto max-w-3xl">
+      <p class="section-kicker !text-[#d9bd6c]"><span class="english-copy">With best compliments from</span><span class="telugu-copy telugu-font">శుభాకాంక్షలతో</span></p>
+      <p class="serif mt-3 text-lg">P. R. Punith Kumar, Relatives &amp; Friends</p>
+      <div class="gold-rule mx-auto my-6 max-w-xs"></div>
+      <p class="text-xs leading-6 text-[#e4d3ad]"><span class="english-copy">With love and blessings from the Pasupuleti &amp; Dandu families</span><span class="telugu-copy telugu-font">పసుపులేటి &amp; దండు కుటుంబాల ప్రేమాభిమానాలతో</span></p>
+      <p class="telugu-font mt-3 text-sm text-[#d9bd6c]">శుభమస్తు</p>
+    </div>
+  </footer>
+
+  <button id="musicToggle" class="music-button fixed bottom-5 right-5 z-40 grid place-items-center rounded-full border-2 border-[#d4af37] bg-[#5c0a1b] text-xl text-[#f8e8a4] shadow-lg transition hover:scale-105 focus:outline-none focus:ring-4 focus:ring-[#d4af37]/40" type="button" aria-label="Unmute wedding music" aria-pressed="false" title="Toggle wedding music">
+    <span id="musicIcon" aria-hidden="true">♫</span>
+  </button>
+
+  <script>
+    (function () {
+      "use strict";
+      const audio = document.getElementById("bgMusic");
+      const musicToggle = document.getElementById("musicToggle");
+      const musicIcon = document.getElementById("musicIcon");
+      let musicWanted = false;
+      let fadeTimer = null;
+      let wasPlayingBeforeHidden = false;
+
+      function updateMusicButton(isPlaying) {
+        musicIcon.textContent = isPlaying ? "♫" : "♪";
+        musicToggle.setAttribute("aria-pressed", String(isPlaying));
+        musicToggle.setAttribute("aria-label", isPlaying ? "Mute wedding music" : "Unmute wedding music");
+      }
+
+      function fadeTo(target, duration, pauseAfter) {
+        if (fadeTimer) window.clearInterval(fadeTimer);
+        const start = audio.volume;
+        const startedAt = performance.now();
+        fadeTimer = window.setInterval(function () {
+          const progress = Math.min((performance.now() - startedAt) / duration, 1);
+          audio.volume = Math.max(0, Math.min(1, start + (target - start) * progress));
+          if (progress >= 1) {
+            window.clearInterval(fadeTimer);
+            fadeTimer = null;
+            if (pauseAfter) {
+              audio.pause();
+              updateMusicButton(false);
+            }
+          }
+        }, 30);
+      }
+
+      function startMusic() {
+        musicWanted = true;
+        audio.volume = 0;
+        const playback = audio.play();
+        if (playback && typeof playback.then === "function") {
+          playback.then(function () {
+            updateMusicButton(true);
+            fadeTo(1, 1200, false);
+          }).catch(function () {
+            musicWanted = false;
+            updateMusicButton(false);
+          });
+        } else {
+          updateMusicButton(true);
+          fadeTo(1, 1200, false);
+        }
+      }
+
+      function stopMusic() {
+        musicWanted = false;
+        if (!audio.paused) fadeTo(0, 500, true);
+        else updateMusicButton(false);
+      }
+
+      document.getElementById("openInvite").addEventListener("click", function () {
+        document.getElementById("intro").classList.add("is-open");
+        startMusic();
+      });
+
+      musicToggle.addEventListener("click", function () {
+        if (musicWanted && !audio.paused) stopMusic();
+        else startMusic();
+      });
+
+      audio.addEventListener("error", function () {
+        musicWanted = false;
+        if (fadeTimer) window.clearInterval(fadeTimer);
+        fadeTimer = null;
+        updateMusicButton(false);
+        musicToggle.title = "Music file unavailable";
+      });
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) {
+          wasPlayingBeforeHidden = musicWanted && !audio.paused;
+          if (wasPlayingBeforeHidden) {
+            if (fadeTimer) window.clearInterval(fadeTimer);
+            fadeTimer = null;
+            audio.pause();
+          }
+        } else if (wasPlayingBeforeHidden && musicWanted) {
+          wasPlayingBeforeHidden = false;
+          audio.play().then(function () {
+            fadeTo(1, 450, false);
+          }).catch(function () {
+            musicWanted = false;
+            updateMusicButton(false);
+          });
+        }
+      });
+
+      document.querySelectorAll(".lang-btn").forEach(function (button) {
+        button.addEventListener("click", function () {
+          const telugu = button.dataset.lang === "te";
+          document.body.classList.toggle("telugu", telugu);
+          document.documentElement.lang = telugu ? "te" : "en";
+          document.querySelectorAll(".lang-btn").forEach(function (item) {
+            const active = item === button;
+            item.setAttribute("aria-pressed", String(active));
+            item.classList.toggle("bg-[#5c0a1b]", active);
+            item.classList.toggle("text-[#fff7df]", active);
+          });
+        });
+      });
+
+      const targetTime = new Date("2026-12-16T03:10:00+05:30").getTime();
+      function updateCountdown() {
+        const remaining = Math.max(0, targetTime - Date.now());
+        const values = {
+          days: Math.floor(remaining / 86400000),
+          hours: Math.floor((remaining % 86400000) / 3600000),
+          minutes: Math.floor((remaining % 3600000) / 60000),
+          seconds: Math.floor((remaining % 60000) / 1000)
+        };
+        Object.keys(values).forEach(function (key) {
+          document.getElementById(key).textContent = String(values[key]).padStart(2, "0");
+        });
+      }
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+
+      const leafRow = document.getElementById("leafRow");
+      for (let i = 0; i < 29; i += 1) {
+        const leaf = document.createElement("span");
+        leafRow.appendChild(leaf);
+      }
+
+      const mandalaGroup = document.getElementById("mandalaPetals");
+      for (let i = 0; i < 24; i += 1) {
+        const petal = document.createElementNS("http://www.w3.org/2000/svg", "ellipse");
+        petal.setAttribute("cx", "200");
+        petal.setAttribute("cy", "111");
+        petal.setAttribute("rx", "12");
+        petal.setAttribute("ry", "49");
+        petal.setAttribute("transform", "rotate(" + (i * 15) + " 200 200)");
+        mandalaGroup.appendChild(petal);
+      }
+
+      function addSparkle() {
+        const particle = document.createElement("span");
+        particle.className = "sparkle";
+        particle.textContent = Math.random() > .5 ? "✦" : "✧";
+        particle.style.left = (Math.random() * 100) + "vw";
+        particle.style.top = (55 + Math.random() * 45) + "vh";
+        particle.style.fontSize = (8 + Math.random() * 10) + "px";
+        document.body.appendChild(particle);
+        window.setTimeout(function () { particle.remove(); }, 9000);
+      }
+      window.setInterval(addSparkle, 1100);
+
+      const blessButton = document.getElementById("blessButton");
+      const wishToast = document.getElementById("wishToast");
+      let toastTimeout;
+      blessButton.addEventListener("click", function () {
+        const bounds = blessButton.getBoundingClientRect();
+        const originX = bounds.left + bounds.width / 2;
+        const originY = bounds.top + bounds.height / 2;
+        const petals = ["✿", "❀", "✦", "❁", "✧", "✿", "❀", "✦"];
+        petals.forEach(function (symbol, index) {
+          const piece = document.createElement("span");
+          const angle = (Math.PI * 2 * index) / petals.length;
+          const distance = 55 + Math.random() * 55;
+          piece.className = "petal-burst";
+          piece.textContent = symbol;
+          piece.style.left = originX + "px";
+          piece.style.top = originY + "px";
+          piece.style.color = index % 2 ? "#b1842e" : "#8a2942";
+          piece.style.setProperty("--dx", (Math.cos(angle) * distance) + "px");
+          piece.style.setProperty("--dy", (Math.sin(angle) * distance) + "px");
+          document.body.appendChild(piece);
+          window.setTimeout(function () { piece.remove(); }, 1300);
+        });
+        wishToast.classList.add("show");
+        window.clearTimeout(toastTimeout);
+        toastTimeout = window.setTimeout(function () { wishToast.classList.remove("show"); }, 3500);
+      });
+    }());
+  </script>
+</body>
+</html>
